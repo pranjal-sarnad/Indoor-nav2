@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width,initial-scale=1">
+
+  <title>Indoor Navigation</title>
+
+  <script src="https://unpkg.com/konva@9/konva.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <div class="header">
+
+    <div class="building-name">
+      <h2>🏢 IDEA LAB</h2>
+      <p>REVA UNIVERSITY</p>
+    </div>
+
+  </div>
+
+  <!-- Search -->
+
+  <div class="search-container">
+
+    <div class="route-panel">
+    <label>📍 Start Location</label>
+    <select id="startLocation">
+     <option>ENTRY</option>
+     <option>MECHANICAL LAB</option>
+     <option>CHEM LAB</option>
+     <option>OPEN OFFICE SPACE</option>
+     <option>PCB MANUFACTURING LAB</option>
+     <option>PCB TESTING LAB</option>
+     <option>PRINCIPAL INVESTIGATORS ROOM</option>
+     <option>MEETING ROOM</option>
+     <option>3D PRINTING LAB</option>
+     </select>
+    
+    <label>🎯 Destination</label>
+    <select id="destinationLocation">
+     <option>Select Destination</option>
+     <option>MECHANICAL LAB</option>
+     <option>CHEM LAB</option>
+     <option>OPEN OFFICE SPACE</option>
+     <option>PCB MANUFACTURING LAB</option>
+     <option>PCB TESTING LAB</option>
+     <option>PRINCIPAL INVESTIGATORS ROOM</option>
+     <option>MEETING ROOM</option>
+     <option>3D PRINTING LAB</option>
+   </select>
+
+</div>
+  </div>
+
+  <!-- Floor Selector -->
+
+  <div class="floor-selector">
+
+    <label>Floor</label>
+
+    <select id="floorSelect">
+      <option>Ground Floor</option>
+      <option>First Floor</option>
+      <option>Second Floor</option>
+    </select>
+
+  </div>
+
+  <!-- Map -->
+
+  <div id="container"></div>
+
+  <!-- Bottom Sheet -->
+
+  <div class="bottom-sheet">
+
+    <div class="info">
+
+      <div>
+        <span>📍 Current</span>
+        <h3>Entry</h3>
+      </div>
+
+      <div>
+        <span>🎯 Destination</span>
+        <h3 id="destinationText">Chem Lab</h3>
+      </div>
+
+      <div>
+        <span>📏 Distance</span>
+        <h3 id="distanceText">25 m</h3>
+      </div>
+
+    </div>
+
+    <button id="navigateBtn">
+      Start Navigation
+    </button>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
